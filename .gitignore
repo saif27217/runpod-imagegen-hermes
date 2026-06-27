@@ -1,0 +1,5 @@
+*.png
+*.jpg
+*.key
+__pycache__/
+*.pyc
